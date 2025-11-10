@@ -1,0 +1,29 @@
+   
+{
+    "courses": [
+        {
+            "name": "HTML",
+            "id": 1,
+            "content": "This is HTML Course full free for collenge students",
+            "image": "http://localhost:3001/assets/HTML.jpeg",
+            "price": 199,
+            "show": true
+        },
+        {
+            "name": "CSS",
+            "id": 2,
+            "content": "This is CSS Course 7 Hours Master ",
+            "image": "http://localhost:3001/assets/CSS.jpeg",
+            "price": 499,
+            "show": true
+        },
+        {
+            "name": "JavaScript",
+            "id": 3,
+            "content": "JS - Zero to Hero Mastery Course ..",
+            "image":"http://localhost:3001/assets/JS.jpeg",
+            "price": 300,
+            "show": true
+        }
+    ]
+}

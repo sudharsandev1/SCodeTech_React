@@ -1,0 +1,111 @@
+
+*{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}.card{
+  
+  background-color: rgb(240, 143, 16);
+  max-width: 40%;
+  border : 1px soild #000;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 10px;
+  margin: 10px;
+}
+@media (max-width: 700px) {
+  .card {
+    max-width: 90%;     /* card becomes narrower */
+  }
+}
+
+.button-card{
+       /* Green */
+        background-color: #28a745;
+  color: white;
+  border: none;
+  margin: 10px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:0.5;
+}
+.button-card-delete{
+       /* Green */
+        background-color: red;
+  color: white;
+  border: none;
+  margin: 10px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition:0.5;
+}
+
+/* Navbar container */
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color : rgb(48, 160, 0); /* dark theme */
+  color: white;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Brand name */
+nav h2 {
+  font-size: 1.8rem;
+  color: #fff;
+   letter-spacing: 1px;
+margin: 0;
+padding-left: 20px;
+}
+
+/* Button */
+.navbar-btn {
+    background-color: #1c9cd8;
+
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.navbar-home {
+    background-color: red;
+  margin-left: 80%;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+@media(max-width :600px){
+  .navbar-home{
+    margin-left: 50%;
+  }
+}
+
+
+/* ✅ Responsive style */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: row;
+    text-align: center;
+    padding: 10px 20px;
+  }
+
+  nav h2 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+  }
+
+  
+}
